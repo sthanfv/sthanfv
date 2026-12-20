@@ -36,3 +36,32 @@ Creo **aplicaciones Android y herramientas web** prácticas, rápidas, seguras y
 - **Privacidad por diseño:** procesar en el dispositivo todo lo que sea posible, sin rastreadores ni telemetría innecesaria.
 - **Rendimiento real:** aplicaciones livianas, rápidas y probadas en hardware real.
 - **Código limpio y transparente:** arquitecturas claras, documentación en español, pruebas automatizadas y transparencia sobre las herramientas usadas.
+
+---
+
+<details>
+<summary><strong>🇬🇧 English version</strong></summary>
+
+<br />
+
+# Hi, I'm `sthanfv` 👋
+
+I build practical, fast, secure, and privacy-focused (*offline-first*) **Android apps and web tools** under **NextCode**.
+
+> **Transparency:** I am not a traditional professional software developer. I lead the product vision, design, quality standards, and real-device testing, and I build these projects in collaboration with AI assistants (**Claude by Anthropic** and **Gemini by Google**).
+
+### Featured public projects
+
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| [**NextTools**](https://github.com/sthanfv/NextTools) | 100% offline Android privacy suite featuring hardware diagnostics, APK Shield, 120 FPS QR scanner, and local firewall (**GPL-3.0**). · [Download latest APK](https://github.com/sthanfv/NextTools/releases/latest) | Kotlin · Jetpack Compose · Material 3 · Shizuku |
+| [**android-server**](https://github.com/sthanfv/android-server) | Lightweight universal web server to run projects and utilities on Android / Termux (**MIT**). | Node.js · Android · Termux |
+| [**La-Leniera**](https://github.com/sthanfv/La-Leniera) | Mobile-first commercial landing page with direct WhatsApp ordering. · [Live site](https://la-leniera.vercel.app) | Next.js 15 · React 19 · TypeScript · Tailwind |
+
+### Principles
+
+- **Privacy by design:** process everything locally whenever possible, with no trackers or unnecessary telemetry.
+- **Real-world performance:** lightweight, responsive apps tested on real hardware.
+- **Clean and transparent:** clear architecture, automated testing, and open disclosure of the tools used.
+
+</details>
