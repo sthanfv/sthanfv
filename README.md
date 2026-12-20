@@ -1,6 +1,8 @@
 # Hola, soy `sthanfv` 👋
 
-Construyo **aplicaciones Android y herramientas web** prácticas, rápidas, seguras y enfocadas en privacidad (*offline-first*) bajo **NextCode**.
+Creo **aplicaciones Android y herramientas web** prácticas, rápidas, seguras y enfocadas en privacidad (*offline-first*) bajo **NextCode**.
+
+> **Transparencia:** No soy desarrollador profesional tradicional. Dirijo la idea, el diseño de producto, las reglas de calidad y las pruebas reales en dispositivos, y construyo estos proyectos en colaboración con asistentes de IA (**Claude de Anthropic** y **Gemini de Google**).
 
 ---
 
@@ -33,4 +35,4 @@ Construyo **aplicaciones Android y herramientas web** prácticas, rápidas, segu
 
 - **Privacidad por diseño:** procesar en el dispositivo todo lo que sea posible, sin rastreadores ni telemetría innecesaria.
 - **Rendimiento real:** aplicaciones livianas, rápidas y probadas en hardware real.
-- **Código limpio:** arquitecturas claras, documentación en español y pruebas automatizadas.
+- **Código limpio y transparente:** arquitecturas claras, documentación en español, pruebas automatizadas y transparencia sobre las herramientas usadas.
